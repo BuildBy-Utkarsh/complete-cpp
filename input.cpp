@@ -8,6 +8,6 @@ int main() {
     cin >> name;
     cout << "enter your age : ";
     cin >> age;
-    cout <<"hello" << name << "you are" << age << "years old";
+    cout <<"hello " << name << " you are " << age << " years old";
     return 0;
 }
