@@ -39,8 +39,8 @@ The following is my planned learning checklist. I will update it as I complete a
 | 01 | Introduction, environment setup, program structure | ✅ |
 | 02 | Variables, data types, constants, input/output | ✅ |
 | 03 | Operators, expressions, type conversion | ✅ |
-| 04 | Conditionals, switch statements, loops | ⬜ |
-| 05 | Functions, scope, overloading, recursion | ⬜ |
+| 04 | Conditionals, switch statements, loops | 🟡 |
+| 05 | Functions, scope, overloading, recursion | 🟡 |
 | 06 | Arrays, multidimensional arrays, strings | ⬜ |
 | 07 | Pointers, references, stack and heap memory | ⬜ |
 | 08 | Classes, objects, constructors, destructors | ⬜ |
